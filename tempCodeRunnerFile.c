@@ -1,0 +1,1 @@
+else { printf("%d is largest  " ,c);
